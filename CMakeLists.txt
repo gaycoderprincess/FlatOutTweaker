@@ -32,6 +32,6 @@ target_include_directories(FlatOutTweaker PUBLIC ../nya-common-fo1)
 target_include_directories(FlatOutTweaker PUBLIC ../FlatOutUCMenuLib/include)
 target_link_options(FlatOutTweaker PRIVATE "-Wl,--exclude-all-symbols")
 set_target_properties(FlatOutTweaker PROPERTIES PREFIX "")
-set_target_properties(FlatOutTweaker PROPERTIES SUFFIX "_gcp.asi")
+set_target_properties(FlatOutTweaker PROPERTIES SUFFIX "_gcp.dll")
 
 target_link_libraries(FlatOutTweaker d3dx9)
